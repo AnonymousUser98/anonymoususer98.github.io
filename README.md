@@ -1,3 +1,5 @@
+<script src="https://keepandroidopen.org/banner.js?size=mini&hidebutton=off&animation=off"></script>
+
 # AnonymousUser98
 This is my GitHub Pages website. See the below section for links to my projects.
 
